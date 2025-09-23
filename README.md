@@ -152,7 +152,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Contributors
 
-- Kenneth Mambo - *Initial work*
+- Michele Timmma - *Initial work*
 
 ---
 
